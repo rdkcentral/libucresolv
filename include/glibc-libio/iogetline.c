@@ -22,7 +22,9 @@
    however invalidate any other reasons why the executable file
    might be covered by the GNU Lesser General Public License.
    This exception applies to code released by its copyright holders
-   in files containing the exception.  */
+   in files containing the exception.
+
+   Modifications Copyright 2018 Comcast Cable Communications Management, LLC.  */
 
 #define __OPTIMIZE__ 1
 #include <libc-symbols.h>
