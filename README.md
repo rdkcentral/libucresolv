@@ -19,6 +19,17 @@ extracting the resolver functions `res_query`, `res_mkquery` and `res_send`
 that they can be used on systems with a uClibc resolver. The glibc code
 is version 2.25.90 (development), as recorded in `version.h`.
 
+History:
+
+  * The first version (1.0) was committed in April 2017, comprising
+    `res_query`, `res_mkquery` and `res_send` extracted from glibc
+    `libresolv`. Further glibc modules and headers were added between
+    July and October 2017, and Comcast changes continued until 2019.
+
+  * The code was developed in https://github.com/xmidt-org/libucresolv and
+    copied from its `master` branch at commit
+    `996c3778b14936c26b49e30f8dbb4933cb2df49a` into this repository.
+
 The repository therefore contains a large amount of third-party code, which
 keeps its original copyright and license:
 
