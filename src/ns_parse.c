@@ -14,7 +14,7 @@
  * ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT
  * OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
  *
- * Modifications Copyright 2017-2018 Comcast Cable Communications Management, LLC.
+ * Modifications Copyright 2018 Comcast Cable Communications Management, LLC.
  */
 
 /* Import. */

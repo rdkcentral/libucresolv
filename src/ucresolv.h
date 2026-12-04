@@ -26,7 +26,7 @@
  * OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
  * SUCH DAMAGE.
  *
- * Modifications Copyright 2017-2018 Comcast Cable Communications Management, LLC.
+ * Modifications Copyright 2018 Comcast Cable Communications Management, LLC.
  */
 
 /*

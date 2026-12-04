@@ -24,7 +24,7 @@
    This exception applies to code released by its copyright holders
    in files containing the exception.
 
-   Modifications Copyright 2017 Comcast Cable Communications Management, LLC.  */
+   Modifications Copyright 2018 Comcast Cable Communications Management, LLC.  */
 
 #define __OPTIMIZE__ 1
 #include <libc-symbols.h>
