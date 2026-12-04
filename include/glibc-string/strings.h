@@ -13,7 +13,9 @@
 
    You should have received a copy of the GNU Lesser General Public
    License along with the GNU C Library; if not, see
-   <http://www.gnu.org/licenses/>.  */
+   <http://www.gnu.org/licenses/>.
+
+   Modifications Copyright 2017 Comcast Cable Communications Management, LLC.  */
 
 #ifndef	_STRINGS_H
 #define	_STRINGS_H	1

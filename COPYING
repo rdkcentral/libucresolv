@@ -1,1 +1,27 @@
-LICENSE
+This repository was created by Comcast Cable Communications Management, LLC from other open sourced repositories, as described in README.md. It is licensed by default under the GNU Lesser General Public License version 2.1, as per COPYING.LGPL and subject to any additional licenses and copyrights included in this file or in individual source files.
+
+Please use the following copyright for new source under this directory:
+
+====================
+Copyright (C) YEAR COMPANY_NAME
+
+This library is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation;
+version 2.1 of the License.
+
+This library is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with this library; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+====================
+
+Modifications are Copyright Comcast Cable Communications Management, LLC unless otherwise indicated.
+
+Some files are licensed under the GPLv2 license as indicated in the file header. A copy of the GPLv2 license is included in COPYING.GPLv2.
+
+For other copyrights: see individual files.
